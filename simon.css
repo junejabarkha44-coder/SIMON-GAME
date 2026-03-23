@@ -1,0 +1,76 @@
+ body{
+    text-align: center;
+}
+.container-2{
+    display:flex;
+    justify-content: center;
+}
+.yellow{
+    width:200px;
+    height:200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin:30px;
+    background-color: #f99b45;
+}
+.pink{
+    width:200px;
+    height:200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin:30px;
+    background-color: #d95980;
+}
+.purple{
+    width:200px;
+    height:200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin:30px;
+    background-color: rgb(136, 17, 153);
+}
+.blue{
+    width:200px;
+    height:200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin:30px;
+    background-color: #63aac0;
+} 
+.flash{
+  background-color: white;
+}
+.userFlash{
+  background-color: aquamarine;
+}
+  /* body{
+    text-align: center;
+ }
+ div{
+    height:100px;
+    width:800px;
+    border:1px solid black;
+    margin: auto;
+    margin-top: 30px;
+    font-weight:bolder;
+ } 
+   #box{
+    height:100px;
+    width:600px;
+    background-color: pink;
+    border: 1px solid black;
+  } 
+  #box {
+      width: 300px;
+      height: 150px;
+      overflow: scroll;
+      background-color: lightblue;
+      border: 2px solid black;
+      padding: 10px;
+    }
+
+     kuch extra content taaki scroll ho sake 
+    .content {
+      height: 600px;
+       background: linear-gradient(white, pink); 
+    }  */
